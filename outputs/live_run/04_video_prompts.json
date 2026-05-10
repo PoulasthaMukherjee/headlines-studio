@@ -1,0 +1,388 @@
+[
+  {
+    "shotRef": "scene_1_shot_1",
+    "model": "seed_2.0",
+    "characterBase": "Arjun: man in his 30s, intense tired eyes, rumpled charcoal suit, messy hair, sharp skin texture.",
+    "scenePrompt": "Close-up of Arjun in a brutalist office, face illuminated by flickering blue holographic data streams. High-contrast rim lighting casts deep shadows, while cold blue light reflects in his eyes. He maintains a static hold, eyes fixed in a thousand-yard stare with jaw slightly clenched. The background shows blurred, humming server racks in darkness. The atmosphere is tense and claustrophobic. Cinematic, tech-noir aesthetic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing skin artifacts, low resolution, shaky camera, inconsistent lighting.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "cinematic",
+      "tech-noir",
+      "high-contrast",
+      "hyper-realistic"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.8,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_1_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "Cinematic portrait of a woman in her late 20s with an angular black bob and deep olive skin, wearing a structured charcoal coat. Sharp, analytical expression, hyper-realistic, 8k resolution, moody noir aesthetic.",
+    "scenePrompt": "Over-the-shoulder shot of Priya, a woman with an angular black bob, standing in a doorway of a brutalist office. She is backlit, hands buried in her charcoal trench coat pockets, leaning against the frame with a heavy-lidded, analytical gaze. The room is bathed in the rhythmic, oscillating blue pulse of a central holographic core, creating deep shadows. Camera performs a slow, steady dolly forward, focusing on her silhouette and the sharp edge-lighting on her coat. The atmosphere is tense and cold, with deep navy and slate tones punctuated by occasional flashes of neon red. Cinematic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, jitter, grainy texture, inconsistent lighting, poorly rendered hands, morphing architecture.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "cinematic",
+      "brutalist architecture",
+      "high contrast",
+      "noir aesthetic",
+      "35mm film grain"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.6,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_1_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "Arjun: man in his 30s, intense tired eyes, rumpled charcoal suit, messy hair, high-contrast textured skin.",
+    "scenePrompt": "Medium shot of Arjun in a brutalist office, bathed in oscillating blue holographic light. Arjun slowly rotates his torso to face Priya, his eyes burdened and weary with finality. Shadow-side lighting carves deep lines into his face, contrasting against the cold #1A1A2E and #0F3460 tones. A slow camera pan tracks his head movement, capturing the subtle shift in his expression. The background server racks are softly blurred, hum with a faint blue glow, while sharp highlights of #E94560 flicker from the core. Cinematic tech-noir aesthetic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing artifacts, lens flare, cartoonish, low resolution",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "cinematic",
+      "tech-noir",
+      "brutalist",
+      "high-contrast"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.8,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "ARJUN: man in 30s, tired eyes, charcoal suit, messy hair. PRIYA: woman in late 20s, angular black bob, olive skin, structured charcoal coat.",
+    "scenePrompt": "Wide shot of a claustrophobic cathedral of towering server racks pulsing with rhythmic, cold blue light, heavy dust motes floating in the air. Arjun in a rumpled charcoal suit walks slowly down the narrow aisle, his movement fluid. Priya stands fixed at the entrance, her sharp silhouette contrasted against the glowing racks, eyes tracking Arjun with analytical detachment. High-contrast rim lighting from blue LEDs, faces obscured in deep shadow. Slow lateral tracking shot following Arjun's path. Cold blue and dark grey palette, moody, tech-noir cinematic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, morphing, lens flare artifacts, grainy texture, inconsistent lighting, shaky cam.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "tech-noir",
+      "cinematic",
+      "high-contrast",
+      "hyper-realistic"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7,
+      "camera_movement": "slow lateral tracking",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "Arjun: 30s male, intense tired eyes, rumpled charcoal suit, messy hair, high-contrast textured skin.",
+    "scenePrompt": "Over-the-shoulder shot of Arjun in a claustrophobic server cathedral. Hard, cold blue key light hits his face from the side, emphasizing wrinkles in his charcoal suit and dust motes floating in the dark air. Arjun stops, slowly rotating his upper body toward Priya. His expression is vacant and hollow, lips moving slightly as he says 'Not what? Not win?'. Camera maintains a static, slightly tilted angle to create a sense of unease and imbalance. Deep shadows, cold blue-white palette, tech-noir cinematic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, morphing features, shaky footage, low resolution, inconsistent lighting, glowing artifacts.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "tech-noir",
+      "cinematic",
+      "high-contrast",
+      "shallow depth of field",
+      "photorealistic"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.7,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "Arjun: A man in his 30s with intense, tired eyes, wearing a rumpled charcoal suit. High-contrast, hyper-realistic, textured skin, messy hair.",
+    "scenePrompt": "Close-up of Arjun in a dark server room. He turns toward a terminal, his hand hovering near a pulsing blue port. Slow, smooth dolly forward into an extreme close-up of his eyes reflecting cold blue light. Floating dust motes drift through deep shadows. His expression shifts from a thousand-yard stare to a flicker of regret. Tight, focused lighting illuminates his face while the background of server racks falls into pitch black. Cinematic tech-noir.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing skin artifacts, low resolution, shaky camera, artificial skin smoothing",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "cinematic",
+      "tech-noir",
+      "high-contrast",
+      "shallow depth of field",
+      "hyper-realistic"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.8,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "Priya: angular black bob, olive skin, structured charcoal coat. Arjun: man in 30s, tired eyes, rumpled charcoal suit.",
+    "scenePrompt": "Wide shot of a desolate concrete rooftop overlooking a glowing, neon-drenched metropolis. Priya with an angular black bob walks toward the roof edge, stopping abruptly with a tight jaw; Arjun stands ten feet behind her with hunched shoulders. Hard orange rim lighting from the city grid silhouettes the figures against deep, moody shadows. The camera performs a slow, smooth pan following Priya’s movement to the edge, capturing the vast, grid-like sprawl below. High-contrast lighting, cold blue and vibrant orange palette, cinematic tech-noir atmosphere.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, morphing, low resolution, shaky camera, cartoonish, oversaturated colors",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "tech-noir",
+      "cinematic lighting",
+      "hyper-realistic",
+      "high contrast"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "slow pan",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "A man in his 30s with intense, tired eyes, wearing a rumpled charcoal suit, messy hair, high-contrast features.",
+    "scenePrompt": "Over-the-shoulder shot of Arjun standing on a desolate concrete rooftop. Arjun steps forward, collar turned up, face partially obscured, eyes fixed in a vacant thousand-yard stare toward a glowing neon-grid metropolis below. Cool blue ambient light reflects off his eyes, contrasting with deep charcoal shadows. The camera holds static as the city lights shimmer in the distance. The atmosphere is tense and cold, with a sharp focus on his textured skin and suit fabric. Cinematic, tech-noir aesthetic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, morphing, grainy, low resolution, shaky camera, out of frame.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "cinematic",
+      "tech-noir",
+      "hyper-realistic",
+      "high-contrast"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.7,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "Priya: late 20s, angular black bob, deep olive skin, structured charcoal coat, sharp analytical features.",
+    "scenePrompt": "Close-up of Priya on a desolate concrete rooftop. High-contrast side lighting casts deep shadows on her cheekbones, illuminated by the orange glow of a neon metropolis below. Camera begins with a soft rack focus from the blurry, grid-like city lights to Priya's piercing eyes. She turns her head slowly toward Arjun, her expression shifting from cold analysis to a flicker of recognition. Her heavy-lidded eyes scan his face with intense, quiet gravity. Atmosphere is tense, moody, and nocturnal. Cinematic noir style.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing artifacts, jittery camera, low resolution, cartoonish, messy hair, poorly rendered eyes.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "cinematic",
+      "film noir",
+      "high contrast",
+      "8k resolution",
+      "35mm lens"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.8,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_4",
+    "model": "seed_2.0",
+    "characterBase": "Arjun: man in his 30s, intense tired eyes, rumpled charcoal suit, silver temples, messy hair, high-contrast textured skin.",
+    "scenePrompt": "Close-up of Arjun on a desolate concrete rooftop overlooking a glowing, neon-drenched metropolis grid. Underexposed lighting highlights the sharp texture of his wrinkled charcoal collar and the silver at his temples. His gaze is fixed firmly on the horizon, hands buried deep in his pockets, body in a static hold. As he speaks, his mouth softens almost imperceptibly. The atmospheric palette shifts between deep slate, charcoal, and embers of neon orange reflecting off his tired, sharp-featured face. Cinematic tech-noir.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, shaky camera, low resolution, cartoonish, oversaturated colors, glowing artifacts.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "cinematic",
+      "tech-noir",
+      "high-contrast",
+      "hyper-realistic",
+      "moody"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.4,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_4_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "55-year-old man, silver buzz cut, sharp facial features, charcoal tactical turtleneck, cold steel-gray eyes",
+    "scenePrompt": "Low angle medium shot of Director Nair standing perfectly still in a claustrophobic, dimly lit command center. His hands are clasped behind his back as he stares intensely at a massive multi-screen array. The scene is bathed in the flickering, cool blue glow of data streams, casting sharp, dramatic shadows across his weathered face. His eyes track a specific data point with a flat, unreadable stare. The environment is dark and industrial with a deep blue and charcoal color palette. The camera remains in a static hold, emphasizing the tense, silent atmosphere. Hyper-realistic skin texture, 8k, cinematic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, morphing, lens flare, bright ambient light, shaky camera, cartoonish, low resolution",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "cinematic",
+      "high-contrast lighting",
+      "industrial aesthetic",
+      "hyper-realistic"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7,
+      "camera_movement": "static",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_4_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "55-year-old man, silver buzz cut, sharp facial features, charcoal tactical turtleneck",
+    "scenePrompt": "Close-up of Director Nair in a dimly lit command center. Hard blue rim light traces his shoulder, contrasting against deep charcoal shadows. A slow rack focus transitions from the flickering, data-heavy monitor screens to Nair's sharp, steel-gray eyes. His heavy-lidded eyes narrow with analytical intensity as he turns his head slightly to address an off-camera subordinate. The atmosphere is claustrophobic and tense, dominated by cold blue ambient light reflecting off his skin. Hyper-realistic textures, 8k resolution, cinematic thriller aesthetic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing skin artifacts, low resolution, shaky camera, inconsistent eye color",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "cinematic",
+      "high-contrast",
+      "industrial thriller",
+      "cold blue palette",
+      "sharp focus"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.7,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_4_shot_3",
+    "model": "kling_2.0",
+    "characterBase": "55-year-old man, precise silver buzz cut, sharp facial features, charcoal tactical turtleneck, cold steel-gray eyes, weathered skin texture.",
+    "scenePrompt": "Wide shot of Director Nair standing in a claustrophobic, dimly lit command center. The space is illuminated by the intense, flickering blue glow of a massive multi-screen monitor array that reflects off his silver hair and sharp facial features. Nair assumes a rigid, stoic posture, his expression detached and analytical. Deep shadows engulf the room's periphery, creating high-contrast lighting. The camera performs a slow, steady dolly out, emphasizing the isolation of the command center. Cold blue and charcoal color palette, hyper-realistic textures, industrial aesthetic, cinematic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, cartoonish, low resolution, shaky camera, lens flare, bright ambient light.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "high contrast",
+      "industrial aesthetic",
+      "photorealistic",
+      "dramatic shadows"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7,
+      "camera_movement": "slow dolly out",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "Arjun: man in his 30s, tired eyes, rumpled charcoal suit, messy hair, high-contrast side lighting, hyper-realistic, 8k, moody tech-noir aesthetic.",
+    "scenePrompt": "Close-up of Arjun in a cramped, brutalist workspace during pre-dawn. High-contrast side lighting from a glowing monitor casts a harsh cyan glow on his face, highlighting his thousand-yard stare and clenched jaw. His index finger hovers millimeters above the keyboard, trembling slightly. The camera performs a slow, creeping zoom toward the finger. Background features stacks of decaying paper in deep blue-hour shadows. The atmosphere is tense, cold, and claustrophobic. Cinematic, tech-noir.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing artifacts, lens flare, saturated colors, low resolution, shaky camera.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "cinematic",
+      "tech-noir",
+      "high-contrast",
+      "moody"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7,
+      "camera_movement": "slow creeping zoom",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "Priya: late 20s, angular black bob, deep olive skin, structured charcoal coat. Arjun: male, dark hair, wearing a worn tech-wear jacket.",
+    "scenePrompt": "Over-the-shoulder shot from behind Arjun's shoulder looking toward Priya. Priya stands with arms folded, eyes locked intently on the back of Arjun's neck, thin straight-lipped expression. The workspace is a cramped brutalist room filled with stacks of decaying paper, bathed in deep blue-hour shadows. A single glowing monitor casts a harsh #E94560 backlight, catching Priya's silver ear cuffs with a sharp metallic glint. Camera holds static as the focus racks slowly from the texture of Arjun's shoulder to Priya’s analytical, heavy-lidded gaze. Pre-dawn atmosphere, tense, cinematic noir style.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing eyes, shaky camera, low resolution, cartoonish, messy hair artifacts.",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "cinematic",
+      "film noir",
+      "hyper-realistic",
+      "high contrast",
+      "35mm lens"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.8,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "Arjun: man in his 30s, intense tired eyes, rumpled charcoal suit, premature silver in hair, messy hair, textured skin.",
+    "scenePrompt": "Medium shot of Arjun in a cramped brutalist workspace. Pre-dawn atmosphere with deep #1A1A2E and #16213E shadows. A single glowing monitor casts a sharp #E94560 and #FFFFFF light on his face. Arjun turns his head slightly toward the camera with a deadpan expression, silver hair catching a soft fill light, before returning his gaze to the screen. Minimalist camera pan follows the head movement. The room is filled with stacks of decaying paper, hum of the monitor visible in the air. Tech-noir, cinematic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, cartoonish, low resolution, shaky camera, artificial skin texture",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "tech-noir",
+      "cinematic",
+      "high-contrast",
+      "shallow depth of field"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.6,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_4",
+    "model": "seed_2.0",
+    "characterBase": null,
+    "scenePrompt": "Extreme close-up macro shot of a weathered mechanical keyboard in a brutalist workspace. A single index finger descends rapidly, striking the 'Enter' key with a sharp, crisp motion, causing a slight vibration of dust motes. Lighting is a harsh, cool-toned pin-light casting deep #1A1A2E shadows, with a subtle #E94560 glow reflecting off the key surface. The background is a soft-focus blur of decaying paper stacks under pre-dawn ambient blue light. High-speed macro capture, sharp focus on texture and impact, cinematic thriller aesthetic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted keys, unrealistic motion, shaky camera, low resolution, motion blur, glowing artifacts",
+    "motionIntensity": "dynamic",
+    "aspectRatio": "16:9",
+    "durationSeconds": 2,
+    "styleModifiers": [
+      "cinematic",
+      "macro photography",
+      "brutalist aesthetic",
+      "high contrast"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.8,
+      "expression_strength": 0.5,
+      "lip_sync_ready": false
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_5",
+    "model": "seed_2.0",
+    "characterBase": "Arjun: A man in his 30s with intense, tired eyes, wearing a rumpled charcoal suit, messy hair, high-contrast features.",
+    "scenePrompt": "Close-up of Arjun in a cramped, brutalist workspace during pre-dawn. Arjun sits in a dark, shadow-drenched room, his face illuminated by the harsh, flickering glow of a single monitor. He leans back into the encroaching darkness, his silhouette fading into the shadows as he closes his eyes with total stillness. The monitor light flickers and abruptly dies, plunging the scene into deep blue-hour darkness. Camera performs a slow, deliberate dolly out. Atmospheric, tense, moody tech-noir aesthetic.",
+    "negativePrompt": "blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, glowing artifacts, jittery camera, inconsistent facial features, low resolution",
+    "motionIntensity": "subtle",
+    "aspectRatio": "16:9",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "tech-noir",
+      "cinematic",
+      "high-contrast",
+      "brutalist",
+      "hyper-realistic"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.9,
+      "expression_strength": 0.7,
+      "lip_sync_ready": true
+    }
+  }
+]

@@ -1,24 +1,26 @@
-import Anthropic from "@anthropic-ai/sdk";
 import * as fs from "fs";
 import * as path from "path";
 
-let _client: Anthropic | null = null;
+// ─── Gemini Client ────────────────────────────────────────────────────────────
 
-export function getClient(): Anthropic {
-    if (!_client) {
-        const apiKey = process.env.ANTHROPIC_API_KEY;
-        if (!apiKey) {
-            throw new Error(
-                "ANTHROPIC_API_KEY environment variable is not set.\n" +
-                "Export it before running: export ANTHROPIC_API_KEY=sk-ant-..."
-            );
-        }
-        _client = new Anthropic({ apiKey });
+const GEMINI_API_URL =
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.1-flash-lite:generateContent";
+
+function getApiKey(): string {
+    const key = process.env.GEMINI_API_KEY;
+    if (!key) {
+        throw new Error(
+            "GEMINI_API_KEY environment variable is not set.\n" +
+            "Run this in your terminal first:\n" +
+            '$env:GEMINI_API_KEY="AIzaSy...your key here..."'
+        );
     }
-    return _client;
+    return key;
 }
 
-export const MODEL = "claude-sonnet-4-6";
+export const MODEL = "gemini-3.1-flash-lite";
+
+// ─── Claude-compatible call wrapper ──────────────────────────────────────────
 
 export interface ClaudeCallOptions {
     systemPrompt: string;
@@ -30,26 +32,42 @@ export interface ClaudeCallOptions {
 
 export async function callClaude(opts: ClaudeCallOptions): Promise<string> {
     const { systemPrompt, userPrompt, maxTokens = 4096, stage, promptLog } = opts;
-    log(`[${stage}] Calling Claude...`);
-    const client = getClient();
-    const message = await client.messages.create({
-        model: MODEL,
-        max_tokens: maxTokens,
-        system: systemPrompt,
-        messages: [{ role: "user", content: userPrompt }],
+
+    log(`[${stage}] Calling Gemini...`);
+
+    const response = await fetch(`${GEMINI_API_URL}?key=${getApiKey()}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            system_instruction: { parts: [{ text: systemPrompt }] },
+            contents: [{ role: "user", parts: [{ text: userPrompt }] }],
+            generationConfig: {
+                maxOutputTokens: maxTokens,
+                temperature: 0.7,
+            },
+        }),
     });
-    const rawText = message.content
-        .filter((b) => b.type === "text")
-        .map((b) => (b as Anthropic.TextBlock).text)
-        .join("\n");
+
+    if (!response.ok) {
+        const err = await response.text();
+        throw new Error(`[${stage}] Gemini API error ${response.status}: ${err}`);
+    }
+
+    const data = await response.json() as any;
+    const rawText: string =
+        data?.candidates?.[0]?.content?.parts?.[0]?.text ?? "";
+
     const completion = rawText
         .replace(/^```(?:json|yaml|)\n?/m, "")
         .replace(/\n?```$/m, "")
         .trim();
+
     promptLog.push({ stage, prompt: userPrompt, completion });
     log(`[${stage}] Done (${completion.length} chars).`);
     return completion;
 }
+
+// ─── Helpers (unchanged) ─────────────────────────────────────────────────────
 
 export function safeParseJSON<T>(text: string, context: string): T {
     try {

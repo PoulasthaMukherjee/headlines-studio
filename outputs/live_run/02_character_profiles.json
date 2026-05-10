@@ -1,0 +1,142 @@
+{
+  "ARJUN": {
+    "name": "Arjun",
+    "age": "mid 30s",
+    "appearance": {
+      "build": "lean and slightly gaunt",
+      "hairColor": "jet black with premature silver at the temples",
+      "hairStyle": "tousled, unkempt professional mid-length",
+      "skinTone": "olive with slight pallor",
+      "eyes": "sharp, dark brown with heavy bags",
+      "clothing": "a rumpled charcoal suit jacket over a wrinkled white button-down with the top button undone",
+      "distinctiveFeatures": [
+        "faint jagged scar on left cheekbone",
+        "constant slight furrow in brow",
+        "calloused fingertips from persistent typing"
+      ]
+    },
+    "personalityArchetype": "The Martyr",
+    "personalityTraits": [
+      "hyper-focused",
+      "cynical",
+      "methodical",
+      "weary",
+      "uncompromising"
+    ],
+    "speakingStyle": "clipped, rhythmic, and low-volume",
+    "expressionPalette": {
+      "resting": "a vacant, thousand-yard stare focused on middle distance",
+      "stressed": "jaw tightened, rapid darting of eyes, shallow breathing",
+      "determined": "narrowed lids with a singular, unblinking focus",
+      "surprised": "a micro-expression of disbelief followed by a cynical smirk",
+      "vulnerable": "a softening of the gaze and a slight slump of the shoulders"
+    },
+    "visualPromptSeed": "A cinematic close-up of a man in his 30s with intense, tired eyes, wearing a rumpled charcoal suit. He stands in a dark server room illuminated by cold blue-white holographic light reflecting off his face. High-contrast lighting, sharp focus on his textured skin and messy hair, hyper-realistic, 8k, moody atmosphere, tech-noir aesthetic, shallow depth of field, background of blurred humming server racks.",
+    "voiceTone": "deliberate and gravelly with a steady, hushed urgency"
+  },
+  "PRIYA": {
+    "name": "Priya",
+    "age": "late 20s",
+    "appearance": {
+      "build": "slender, athletic, poised",
+      "hairColor": "jet black",
+      "hairStyle": "sharp, angular chin-length bob with blunt bangs",
+      "skinTone": "deep olive, warm undertones",
+      "eyes": "piercing, amber-brown, observant",
+      "clothing": "structured charcoal trench coat over a high-neck ribbed turtleneck, minimalist silver ear cuffs",
+      "distinctiveFeatures": [
+        "faint horizontal scar across the left eyebrow",
+        "sharp, defined cheekbones",
+        "habitual furrow between brows"
+      ]
+    },
+    "personalityArchetype": "The Skeptic",
+    "personalityTraits": [
+      "hyper-vigilant",
+      "pragmatic",
+      "cynical",
+      "methodical",
+      "unwavering"
+    ],
+    "speakingStyle": "Precise, rhythmic, and clipped; she prioritizes brevity and avoids filler words.",
+    "expressionPalette": {
+      "resting": "A thin, straight-lipped line with heavy-lidded, analytical eyes.",
+      "stressed": "Jaw tightens visibly, eyes darting to scan exits or threats.",
+      "determined": "Slight narrowing of the eyes, chin tucked slightly down, intense direct gaze.",
+      "surprised": "A rapid, involuntary intake of breath and a sharp widening of the eyes.",
+      "vulnerable": "Softening of the brow, momentary loss of focus, slight tremble in the lower lip."
+    },
+    "visualPromptSeed": "Cinematic portrait of a woman in her late 20s with an angular black bob and deep olive skin, standing on a high-rise balcony at night. Background is a blurred, neon-lit sprawling city skyline. She wears a structured charcoal coat, face partially illuminated by cool blue ambient city light. Sharp, analytical expression, hyper-realistic, 8k resolution, shot on 35mm lens, moody noir aesthetic, high contrast, detailed skin texture.",
+    "voiceTone": "Low-register, deliberate, and crisp; she speaks with the measured cadence of someone who expects to be interrupted."
+  },
+  "DIRECTOR NAIR": {
+    "name": "DIRECTOR NAIR",
+    "age": "mid 50s",
+    "appearance": {
+      "build": "lean, rigid, broad-shouldered military posture",
+      "hairColor": "stark silver",
+      "hairStyle": "short, precise military buzz cut with a clean fade",
+      "skinTone": "weathered, olive-toned with deep laugh lines",
+      "eyes": "piercing, steel-gray, observant",
+      "clothing": "charcoal gray tactical turtleneck under a structured wool blazer",
+      "distinctiveFeatures": [
+        "vertical scar running through the left eyebrow",
+        "calloused knuckles",
+        "faint crow's feet from years of squinting in bright environments"
+      ]
+    },
+    "personalityArchetype": "The Commander",
+    "personalityTraits": [
+      "hyper-vigilant",
+      "meticulous",
+      "stoic",
+      "decisive",
+      "uncompromising"
+    ],
+    "speakingStyle": "Authoritative, clipped, and economical with words.",
+    "expressionPalette": {
+      "resting": "a flat, unreadable stare directed at screens",
+      "stressed": "tightening of the jawline with a slight narrowing of the eyes",
+      "determined": "firmly set lips and a focused, unblinking gaze",
+      "surprised": "a micro-expression of a single raised eyebrow",
+      "vulnerable": "a momentary softening of the gaze, looking downward and away"
+    },
+    "visualPromptSeed": "Cinematic medium shot of a 55-year-old man with a precise silver buzz cut, sharp facial features, wearing a charcoal tactical turtleneck, standing in a dimly lit command center. Multiple glowing wall monitors reflect in his cold, steel-gray eyes. High contrast lighting, dramatic shadows, sharp focus, 8k resolution, industrial aesthetic, military precision, hyper-realistic skin texture, depth of field.",
+    "voiceTone": "Deep, resonant, and deliberate with a rhythmic, staccato cadence."
+  },
+  "NAIR": {
+    "name": "Nair",
+    "age": "mid 50s",
+    "appearance": {
+      "build": "lean, rigid, wire-taut posture",
+      "hairColor": "salt-and-pepper silver",
+      "hairStyle": "military-grade short crop, faded sides",
+      "skinTone": "weathered, olive-toned with deep-set laugh lines",
+      "eyes": "piercing, ice-blue, heavy-lidded",
+      "clothing": "charcoal high-neck tactical turtleneck, structured wool blazer",
+      "distinctiveFeatures": [
+        "faint horizontal scar across the bridge of the nose",
+        "calloused knuckles",
+        "frequent subtle squint"
+      ]
+    },
+    "personalityArchetype": "The Strategist",
+    "personalityTraits": [
+      "unflappable",
+      "methodical",
+      "authoritative",
+      "guarded",
+      "cynical"
+    ],
+    "speakingStyle": "clipped, precise, low-register, minimal filler words",
+    "expressionPalette": {
+      "resting": "blank, analytical stare",
+      "stressed": "tightening of the jaw, slight narrowing of eyes",
+      "determined": "firmly set mouth, intense unblinking focus",
+      "surprised": "single raised eyebrow, micro-twitch of the cheek",
+      "vulnerable": "a momentary softening of the gaze, looking away toward the monitors"
+    },
+    "visualPromptSeed": "Cinematic medium shot of a 55-year-old man with silver hair and a military buzzcut, standing in a dimly lit surveillance room. Blue light from multiple wall-mounted monitors illuminates his sharp, weathered features and charcoal turtleneck. High contrast lighting, hyper-realistic skin textures, shallow depth of field, 8k resolution, cold color palette, professional photography, focus on intense analytical gaze.",
+    "voiceTone": "deliberate, gravelly, rhythmically steady, authoritative cadence"
+  }
+}

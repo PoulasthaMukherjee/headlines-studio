@@ -1,0 +1,176 @@
+{
+  "title": "The Breach",
+  "characters": [
+    {
+      "name": "ARJUN",
+      "description": "30s, intense, rumpled suit"
+    },
+    {
+      "name": "PRIYA",
+      "description": ""
+    },
+    {
+      "name": "DIRECTOR NAIR",
+      "description": "50s, silver-haired, ex-military"
+    },
+    {
+      "name": "NAIR",
+      "description": ""
+    }
+  ],
+  "scenes": [
+    {
+      "sceneNumber": 1,
+      "heading": "INT. DIMLY LIT OFFICE — NIGHT",
+      "location": "DIMLY LIT OFFICE",
+      "timeOfDay": "NIGHT",
+      "interior": true,
+      "characters": [
+        "ARJUN",
+        "PRIYA"
+      ],
+      "stagingNotes": [
+        "ARJUN (30s, intense, rumpled suit) stares at a holographic display.",
+        "PRIYA (late 20s, sharp, skeptical) leans in from the doorway.",
+        "Arjun finally turns. His eyes carry the weight of something irreversible.",
+        "We own it now.",
+        "---"
+      ],
+      "dialogue": [
+        {
+          "character": "ARJUN",
+          "text": "They said it couldn't be done. But we're already inside."
+        },
+        {
+          "character": "PRIYA",
+          "text": "Inside what, exactly? You never finish your sentences."
+        },
+        {
+          "character": "ARJUN",
+          "text": "The Meridian core. Every transaction, every identity record."
+        }
+      ]
+    },
+    {
+      "sceneNumber": 2,
+      "heading": "INT. SERVER ROOM — CONTINUOUS",
+      "location": "SERVER ROOM",
+      "timeOfDay": "CONTINUOUS",
+      "interior": true,
+      "characters": [
+        "PRIYA",
+        "ARJUN"
+      ],
+      "stagingNotes": [
+        "Rows of humming servers cast a blue-white glow. ARJUN moves between them.",
+        "---"
+      ],
+      "dialogue": [
+        {
+          "character": "PRIYA",
+          "text": "Arjun. This wasn't the plan. We were supposed to expose them, not—"
+        },
+        {
+          "character": "ARJUN",
+          "text": "Not what? Not win?"
+        },
+        {
+          "character": "ARJUN",
+          "text": "Winning looks different up close."
+        }
+      ]
+    },
+    {
+      "sceneNumber": 3,
+      "heading": "EXT. ROOFTOP — NIGHT",
+      "location": "ROOFTOP",
+      "timeOfDay": "NIGHT",
+      "interior": false,
+      "characters": [
+        "PRIYA",
+        "ARJUN"
+      ],
+      "stagingNotes": [
+        "Wind. City lights sprawl below. PRIYA steps out first.",
+        "There's just a body count.",
+        "---"
+      ],
+      "dialogue": [
+        {
+          "character": "PRIYA",
+          "text": "If Meridian traces this back to us before morning, there's no story."
+        },
+        {
+          "character": "ARJUN",
+          "text": "Then we publish before morning."
+        },
+        {
+          "character": "PRIYA",
+          "text": "You've already written it, haven't you."
+        },
+        {
+          "character": "ARJUN",
+          "text": "Three hours ago."
+        }
+      ]
+    },
+    {
+      "sceneNumber": 4,
+      "heading": "INT. MERIDIAN CONTROL ROOM — SAME TIME",
+      "location": "MERIDIAN CONTROL ROOM",
+      "timeOfDay": "SAME TIME",
+      "interior": true,
+      "characters": [
+        "DIRECTOR NAIR",
+        "NAIR"
+      ],
+      "stagingNotes": [
+        "DIRECTOR NAIR (50s, silver-haired, ex-military) stands before a wall of monitors.",
+        "---"
+      ],
+      "dialogue": [
+        {
+          "character": "NAIR",
+          "text": "Two people. That's all it took."
+        },
+        {
+          "character": "NAIR",
+          "text": "Find them before they file."
+        }
+      ]
+    },
+    {
+      "sceneNumber": 5,
+      "heading": "INT. ARJUN'S APARTMENT — PRE-DAWN",
+      "location": "ARJUN'S APARTMENT",
+      "timeOfDay": "PRE-DAWN",
+      "interior": true,
+      "characters": [
+        "PRIYA",
+        "ARJUN"
+      ],
+      "stagingNotes": [
+        "ARJUN sits at a desk, finger hovering over a keyboard. PRIYA watches."
+      ],
+      "dialogue": [
+        {
+          "character": "PRIYA",
+          "text": "Once you push that, we can't take it back."
+        },
+        {
+          "character": "ARJUN",
+          "text": "We were never going to take it back."
+        },
+        {
+          "character": "PRIYA",
+          "text": "Then do it."
+        },
+        {
+          "character": "ARJUN",
+          "text": "It's done."
+        }
+      ]
+    }
+  ],
+  "rawText": "[omitted from disk — see input file]"
+}
