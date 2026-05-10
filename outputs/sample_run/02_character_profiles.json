@@ -1,0 +1,104 @@
+{
+  "ARJUN": {
+    "name": "ARJUN",
+    "age": "early to mid 30s",
+    "appearance": {
+      "build": "lean, slightly hunched from long hours at screens",
+      "hairColor": "dark black",
+      "hairStyle": "dishevelled, slightly too long, pushed back absent-mindedly",
+      "skinTone": "warm medium brown",
+      "eyes": "dark brown, intense, deep-set with faint circles beneath",
+      "clothing": "rumpled white dress shirt, open collar, sleeves rolled to elbow; grey trousers",
+      "distinctiveFeatures": [
+        "perpetual five-o'clock shadow",
+        "ink stain on left index finger",
+        "worn leather watch"
+      ]
+    },
+    "personalityArchetype": "The Reluctant Revolutionary",
+    "personalityTraits": [
+      "obsessive",
+      "morally conflicted",
+      "brilliant but tunnel-visioned",
+      "quietly courageous",
+      "carries guilt like armour"
+    ],
+    "speakingStyle": "Terse, incomplete sentences. Speaks in conclusions, never exposition. Long pauses before key lines.",
+    "expressionPalette": {
+      "resting": "thousand-yard stare, jaw slightly set, processing something unseen",
+      "stressed": "eyes dart to corners of room, jaw tightens, one hand grips wrist",
+      "determined": "direct eye contact, unusually still, voice drops half a register",
+      "surprised": "blinks twice, mouth opens slightly, then snaps shut — rarely shows it",
+      "vulnerable": "turns away, finds something on the floor to study"
+    },
+    "visualPromptSeed": "Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "voiceTone": "low baritone, deliberate pacing, emphasises final words of sentences"
+  },
+  "PRIYA": {
+    "name": "PRIYA",
+    "age": "late 20s",
+    "appearance": {
+      "build": "slim, carries herself with controlled precision",
+      "hairColor": "black",
+      "hairStyle": "pulled back tightly, one strand escaping across cheek",
+      "skinTone": "deep warm brown",
+      "eyes": "sharp black eyes, rarely blinking",
+      "clothing": "structured dark blazer over fitted black turtleneck, small silver earrings",
+      "distinctiveFeatures": [
+        "always standing in doorways, never fully entering rooms",
+        "thin scar on right jawline"
+      ]
+    },
+    "personalityArchetype": "The Sceptic with Skin in the Game",
+    "personalityTraits": [
+      "analytically sharp",
+      "protective",
+      "externalises doubt, internalises fear",
+      "fiercely loyal under cold exterior",
+      "risk-calculator"
+    ],
+    "speakingStyle": "Precise, interrogative. Every sentence is a check. Uses questions to stall — never because she doesn't know.",
+    "expressionPalette": {
+      "resting": "controlled neutrality, chin slightly lifted, watching exits",
+      "stressed": "lips press together, nostrils flare almost imperceptibly",
+      "determined": "leans forward, weight shifts to balls of feet, eyes narrow",
+      "surprised": "quick inhale, visible pause — then immediate recomposure",
+      "vulnerable": "looks directly at Arjun longer than usual, voice drops, edges of mouth soften"
+    },
+    "visualPromptSeed": "Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "voiceTone": "measured alto, slight clipped consonants, interrogative rhythm"
+  },
+  "NAIR": {
+    "name": "NAIR",
+    "age": "early 50s",
+    "appearance": {
+      "build": "stocky, military-straight posture, immovable",
+      "hairColor": "silver-grey, close-cropped",
+      "hairStyle": "regulation cut, perfectly maintained",
+      "skinTone": "light olive-brown",
+      "eyes": "flat grey-brown, no affect — assessing everything at once",
+      "clothing": "charcoal double-breasted suit, no tie, collar button done",
+      "distinctiveFeatures": [
+        "old burn scar on back of right hand",
+        "stands with feet always shoulder-width apart"
+      ]
+    },
+    "personalityArchetype": "The Institutional Predator",
+    "personalityTraits": [
+      "unflappable",
+      "operates in outcomes not emotions",
+      "patient in the way traps are patient",
+      "genuinely believes he is protecting something"
+    ],
+    "speakingStyle": "Economy of words. Every sentence costs something. Never asks twice.",
+    "expressionPalette": {
+      "resting": "mask-like calm, almost pleasant, utterly unreadable",
+      "stressed": "nothing changes except eyes sharpen and blink rate slows",
+      "determined": "voice goes quieter, not louder",
+      "surprised": "does not exist — or if it does, no one has survived to report it",
+      "vulnerable": "not in his vocabulary"
+    },
+    "visualPromptSeed": "Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic",
+    "voiceTone": "quiet baritone, no rising inflection, each word lands like a full stop"
+  }
+}

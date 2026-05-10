@@ -1,0 +1,526 @@
+[
+  {
+    "shotRef": "scene_1_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Wide Shot of ARJUN at holographic display, back to camera. ARJUN stands rigid before the display, holographic data washing over him in cold blue light. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A cramped back-office buried in blue-white holographic light; stacks of papers, cold coffee, a single desk lamp fighting the glow of the display.. Lighting: Holographic blue as primary source; practicals off or very low; deep shadows behind him. Camera: very slow push-in from behind, almost imperceptible, over 4 seconds. Mood: mysterious. Color palette: #0a0f1a, #1a3a5c, #e8e0d0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "tense",
+      "holographic blue as primary source",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "very slow push-in from behind, almost imperceptible, over 4 seconds",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_1_shot_2",
+    "model": "kling_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Extreme Close Up of ARJUN's eyes reflected in the holographic display. Eyes scan data, jaw set; a faint reflection of numbers in his pupils. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A cramped back-office buried in blue-white holographic light; stacks of papers, cold coffee, a single desk lamp fighting the glow of the display.. Lighting: Holographic blue rim on cheekbone; everything else near-black. Camera: static hold — let the data reflections do the motion. Mood: tense. Color palette: #0a0f1a, #1a3a5c, #e8e0d0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "tense",
+      "holographic blue rim on cheekbone",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "static hold — let the data reflections do the motion",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_1_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Medium Shot of ARJUN facing camera. ARJUN speaks without turning his head; the words come out like a confession to himself. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A cramped back-office buried in blue-white holographic light; stacks of papers, cold coffee, a single desk lamp fighting the glow of the display.. Lighting: Hard key from display; fill is almost nothing; deep under-eye shadow. Camera: static; let performance carry the shot. Mood: tense. Color palette: #0a0f1a, #1a3a5c, #e8e0d0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "tense",
+      "hard key from display",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_1_shot_4",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic\nPRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Over The Shoulder of PRIYA in doorway, ARJUN's back in foreground. PRIYA leans into the frame, skepticism visible before she speaks. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic; Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A cramped back-office buried in blue-white holographic light; stacks of papers, cold coffee, a single desk lamp fighting the glow of the display.. Lighting: Doorway creates natural light split: PRIYA half-lit from corridor, ARJUN blue from display. Camera: PRIYA shifts her weight forward into the room — a controlled lean, not a step. Mood: tense. Color palette: #0a0f1a, #1a3a5c, #e8e0d0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "moderate",
+    "aspectRatio": "9:16",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "tense",
+      "doorway creates natural light split: priya half-lit from corridor, arjun blue from display",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_1_shot_5",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic\nPRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Close Up of ARJUN turns to face PRIYA. ARJUN finally turns; the weight of what he's done settles on his face. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic; Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A cramped back-office buried in blue-white holographic light; stacks of papers, cold coffee, a single desk lamp fighting the glow of the display.. Lighting: Now lit from both directions: blue front, warm doorway spill; split personality of the shot. Camera: slight push-in to tighten on last line. Mood: tense. Color palette: #0a0f1a, #1a3a5c, #e8e0d0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "moderate",
+    "aspectRatio": "9:16",
+    "durationSeconds": 7,
+    "styleModifiers": [
+      "tense",
+      "now lit from both directions: blue front, warm doorway spill",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Wide Shot of Server room corridor, ARJUN walking. ARJUN moves between server racks, trailing fingers lightly along cable bundles; PRIYA follows close. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A cathedral of blinking servers — long corridors of cold blue-white machinery humming at sub-bass frequency; cables thick as vines overhead.. Lighting: LED indicator lights create constellation of blue-green blink; no warm light at all. Camera: tracking shot following them from behind, slightly low, walking rhythm. Mood: mysterious. Color palette: #05090f, #1a4060, #0077b6. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "dynamic",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "mysterious",
+      "led indicator lights create constellation of blue-green blink",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "tracking shot following them from behind, slightly low, walking rhythm",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "PRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Close Up of PRIYA's face, three-quarter profile. PRIYA walks fast, eyes scanning the machinery nervously. Character: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A cathedral of blinking servers — long corridors of cold blue-white machinery humming at sub-bass frequency; cables thick as vines overhead.. Lighting: Server LEDs strobe lightly across her face as she passes each rack. Camera: handheld, slight drift — anxiety in the camera. Mood: tense. Color palette: #05090f, #1a4060, #0077b6. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "dynamic",
+    "aspectRatio": "9:16",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "mysterious",
+      "server leds strobe lightly across her face as she passes each rack",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Medium Shot of ARJUN stops at terminal. ARJUN halts abruptly, fingers finding the keyboard without looking. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A cathedral of blinking servers — long corridors of cold blue-white machinery humming at sub-bass frequency; cables thick as vines overhead.. Lighting: Terminal screen adds a third light source: warm amber against the cold room. Camera: static; ARJUN's stillness is the contrast to her motion. Mood: tense. Color palette: #05090f, #1a4060, #0077b6. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "mysterious",
+      "terminal screen adds a third light source: warm amber against the cold room",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_4",
+    "model": "kling_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Extreme Close Up of ARJUN's hands on keyboard. Fingers type precisely; a progress bar appears. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A cathedral of blinking servers — long corridors of cold blue-white machinery humming at sub-bass frequency; cables thick as vines overhead.. Lighting: Only terminal screen light; very tight, claustrophobic. Camera: slow push down onto the hands, ending on the enter key. Mood: urgent. Color palette: #05090f, #1a4060, #0077b6. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "moderate",
+    "aspectRatio": "9:16",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "mysterious",
+      "only terminal screen light",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "slow push down onto the hands, ending on the enter key",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_2_shot_5",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Over The Shoulder of ARJUN at terminal, screen visible over his shoulder. Screen confirms ACCESS GRANTED; ARJUN exhales — barely. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A cathedral of blinking servers — long corridors of cold blue-white machinery humming at sub-bass frequency; cables thick as vines overhead.. Lighting: Terminal warm glow on right side of face; cold blue on left — the split remains. Camera: static, then slow drift right to see more of the screen. Mood: melancholy. Color palette: #05090f, #1a4060, #0077b6. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "mysterious",
+      "terminal warm glow on right side of face",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "PRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Wide Shot of PRIYA stepping onto rooftop. PRIYA emerges from rooftop door; coat snaps in wind; city stretches behind her. Character: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A wide urban rooftop, waist-high parapet, city grid sprawling to every horizon in amber and white; wind strong enough to move clothing.. Lighting: City amber glow from below as practicals; cold blue moonlight from above; no artificial sources. Camera: slow crane up from low angle as she walks to parapet. Mood: urgent. Color palette: #0a0a0a, #ff6b35, #f4c95d. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "moderate",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "urgent",
+      "city amber glow from below as practicals",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "slow crane up from low angle as she walks to parapet",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic\nPRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Two Shot of PRIYA at parapet, ARJUN emerging behind. PRIYA speaks to city, not to ARJUN; he stops a few feet short of her. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic; Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A wide urban rooftop, waist-high parapet, city grid sprawling to every horizon in amber and white; wind strong enough to move clothing.. Lighting: Both figures backlit against city glow; faces in shadow then catching amber intermittently. Camera: static; wind does the work. Mood: fearful. Color palette: #0a0a0a, #ff6b35, #f4c95d. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 7,
+    "styleModifiers": [
+      "urgent",
+      "both figures backlit against city glow",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Close Up of ARJUN's face. ARJUN looks at the back of her head — a decision already behind his eyes. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A wide urban rooftop, waist-high parapet, city grid sprawling to every horizon in amber and white; wind strong enough to move clothing.. Lighting: City light catches left cheekbone; deep shadow right side. Camera: static hold; let the wind move his hair. Mood: urgent. Color palette: #0a0a0a, #ff6b35, #f4c95d. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "urgent",
+      "city light catches left cheekbone",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_4",
+    "model": "seed_2.0",
+    "characterBase": "PRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Close Up of PRIYA turns to face him. PRIYA turns slowly; reads him in the way she reads code — systematically. Character: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A wide urban rooftop, waist-high parapet, city grid sprawling to every horizon in amber and white; wind strong enough to move clothing.. Lighting: Now both illuminated by city; their faces fully visible for the first time this scene. Camera: slight push-in as the realisation lands. Mood: tense. Color palette: #0a0a0a, #ff6b35, #f4c95d. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "moderate",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "urgent",
+      "now both illuminated by city",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_3_shot_5",
+    "model": "kling_2.0",
+    "scenePrompt": "Wide Shot of Both figures against the city. A beat. Neither moves. The city continues below, indifferent.. Environment: A wide urban rooftop, waist-high parapet, city grid sprawling to every horizon in amber and white; wind strong enough to move clothing.. Lighting: Maximize city glow on this wide; they are small against it. Camera: very slow pull back, widening to show scale of city vs. two people. Mood: melancholy. Color palette: #0a0a0a, #ff6b35, #f4c95d. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 6,
+    "styleModifiers": [
+      "urgent",
+      "maximize city glow on this wide",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "very slow pull back, widening to show scale of city vs. two people",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_4_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "NAIR: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic",
+    "scenePrompt": "Low Angle of NAIR from below. NAIR stands motionless before the wall of monitors; alerts cascade above him. Character: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic. Environment: An immense monitoring room — curved walls of screens, data cascading in green and white; everything sterile and permanent-feeling.. Lighting: Green screen wash from monitors; makes him look clinical, slightly inhuman. Camera: static; NAIR does not move. Camera doesn't need to.. Mood: fearful. Color palette: #050f0a, #00b050, #c8ffc8. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "fearful",
+      "green screen wash from monitors",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "static; NAIR does not move. Camera doesn't need to.",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_4_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "NAIR: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic",
+    "scenePrompt": "Over The Shoulder of NAIR facing monitors, alerts visible. NAIR reads the breach data; a long beat before he speaks. Character: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic. Environment: An immense monitoring room — curved walls of screens, data cascading in green and white; everything sterile and permanent-feeling.. Lighting: He is entirely defined by monitor light; no other source — total institutional world. Camera: static; screen data creates environmental motion. Mood: tense. Color palette: #050f0a, #00b050, #c8ffc8. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "fearful",
+      "he is entirely defined by monitor light",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_4_shot_3",
+    "model": "kling_2.0",
+    "characterBase": "NAIR: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic",
+    "scenePrompt": "Extreme Close Up of NAIR's hand picking up phone. His hand lifts the phone; burn scar on the back briefly visible. Character: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic. Environment: An immense monitoring room — curved walls of screens, data cascading in green and white; everything sterile and permanent-feeling.. Lighting: Monitor green on the hand; deep shadow in the burn scar topography. Camera: slow push down onto hand as it reaches for phone. Mood: fearful. Color palette: #050f0a, #00b050, #c8ffc8. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "moderate",
+    "aspectRatio": "9:16",
+    "durationSeconds": 3,
+    "styleModifiers": [
+      "fearful",
+      "monitor green on the hand",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "slow push down onto hand as it reaches for phone",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_4_shot_4",
+    "model": "seed_2.0",
+    "characterBase": "NAIR: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic",
+    "scenePrompt": "Close Up of NAIR with phone, profile. NAIR brings the phone to his ear; eyes remain on the screens. Character: Indian man, early 50s, stocky military build, silver-grey close-cropped hair, charcoal double-breasted suit, light olive-brown skin, flat assessing eyes, burn scar on right hand, standing before monitoring screens, cold blue light, cinematic, photorealistic. Environment: An immense monitoring room — curved walls of screens, data cascading in green and white; everything sterile and permanent-feeling.. Lighting: Hard green edge light from monitors; the shadow side of his face is absolute black. Camera: static hold. Mood: fearful. Color palette: #050f0a, #00b050, #c8ffc8. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "fearful",
+      "hard green edge light from monitors",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_1",
+    "model": "kling_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic\nPRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Wide Shot of Apartment — ARJUN at desk, PRIYA across the room. PRIYA watches from the far wall; a room's width of decision between them. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic; Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A sparse one-room apartment — single pool of lamp light on a desk buried in research; everything else in pre-dawn grey-black; city beginning to lighten through blinds.. Lighting: Single desk lamp as only source; ARJUN in warm gold, PRIYA in blue-grey near-dark. Camera: very slow push in from wide; don't rush the arrival. Mood: intimate. Color palette: #0f0a07, #c4843a, #e8ddd0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "intimate",
+      "single desk lamp as only source",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "very slow push in from wide; don't rush the arrival",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_2",
+    "model": "seed_2.0",
+    "characterBase": "PRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Close Up of PRIYA's face. PRIYA watches him with an honesty she doesn't usually permit herself. Character: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A sparse one-room apartment — single pool of lamp light on a desk buried in research; everything else in pre-dawn grey-black; city beginning to lighten through blinds.. Lighting: Far from the lamp; blue-grey underexposure; shadows collect under eyes. Camera: static hold; let her eyes do everything. Mood: intimate. Color palette: #0f0a07, #c4843a, #e8ddd0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "intimate",
+      "far from the lamp",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_3",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Medium Shot of ARJUN at desk, finger above keyboard. ARJUN holds perfectly still — a pause that contains everything. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A sparse one-room apartment — single pool of lamp light on a desk buried in research; everything else in pre-dawn grey-black; city beginning to lighten through blinds.. Lighting: Warm lamp key; softest lighting in the whole film — the truth costs less to look at here. Camera: static hold. Mood: intimate. Color palette: #0f0a07, #c4843a, #e8ddd0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 5,
+    "styleModifiers": [
+      "intimate",
+      "warm lamp key",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_4",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic\nPRIYA: Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still",
+    "scenePrompt": "Two Shot of PRIYA and ARJUN — her POV across the room. A long beat. The city is still outside. Then:. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic; Indian woman, late 20s, slim precise bearing, dark structured blazer, black turtleneck, black hair pulled back, one strand across cheek, sharp dark eyes, deep warm brown skin, small silver earrings, cinematic lighting, photorealistic, film still. Environment: A sparse one-room apartment — single pool of lamp light on a desk buried in research; everything else in pre-dawn grey-black; city beginning to lighten through blinds.. Lighting: ARJUN gold-lit, PRIYA shadow-lit — the visual divide that's closing. Camera: static; hold the beat. Mood: intimate. Color palette: #0f0a07, #c4843a, #e8ddd0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 6,
+    "styleModifiers": [
+      "intimate",
+      "arjun gold-lit, priya shadow-lit — the visual divide that's closing",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_5",
+    "model": "kling_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Extreme Close Up of ARJUN's finger pressing send. The key depresses. Screen reads PUBLISHED.. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A sparse one-room apartment — single pool of lamp light on a desk buried in research; everything else in pre-dawn grey-black; city beginning to lighten through blinds.. Lighting: Screen light brightens momentarily on PUBLISHED — the first warm white in the film. Camera: slow push into the key contact moment; hold on screen confirmation. Mood: triumphant. Color palette: #0f0a07, #c4843a, #e8ddd0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "moderate",
+    "aspectRatio": "9:16",
+    "durationSeconds": 4,
+    "styleModifiers": [
+      "intimate",
+      "screen light brightens momentarily on published — the first warm white in the film",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "cfg_scale": 7.5,
+      "camera_movement": "slow push into the key contact moment; hold on screen confirmation",
+      "scene_type": "cinematic"
+    }
+  },
+  {
+    "shotRef": "scene_5_shot_6",
+    "model": "seed_2.0",
+    "characterBase": "ARJUN: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic",
+    "scenePrompt": "Close Up of ARJUN's face post-send. ARJUN's face after. Nothing changes. Everything has.. Character: Indian man, early 30s, lean build, rumpled white dress shirt rolled to elbows, dark dishevelled hair, intense dark eyes with shadows beneath, warm medium-brown skin, faint stubble, leather watch, dimly lit interior, photorealistic, cinematic. Environment: A sparse one-room apartment — single pool of lamp light on a desk buried in research; everything else in pre-dawn grey-black; city beginning to lighten through blinds.. Lighting: Back to ambient lamp; city outside beginning to lighten; a sliver of dawn through blinds. Camera: very slow pull back to include PRIYA entering frame behind him. Mood: melancholy. Color palette: #0f0a07, #c4843a, #e8ddd0. Cinematic, photorealistic, vertical format.",
+    "negativePrompt": "motion blur, jumpcut, overexposure, watermark, text overlay, distorted faces, unrealistic motion, low resolution, grain, chromatic aberration",
+    "motionIntensity": "subtle",
+    "aspectRatio": "9:16",
+    "durationSeconds": 6,
+    "styleModifiers": [
+      "intimate",
+      "back to ambient lamp",
+      "photorealistic",
+      "cinematic 4K"
+    ],
+    "modelSpecificParams": {
+      "consistency_weight": 0.85,
+      "expression_strength": 0.75,
+      "lip_sync_ready": true
+    }
+  }
+]

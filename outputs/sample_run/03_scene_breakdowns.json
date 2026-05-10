@@ -1,0 +1,424 @@
+[
+  {
+    "sceneNumber": 1,
+    "heading": "INT. DIMLY LIT OFFICE — NIGHT",
+    "environment": "A cramped back-office buried in blue-white holographic light; stacks of papers, cold coffee, a single desk lamp fighting the glow of the display.",
+    "timeOfDay": "NIGHT",
+    "overallMood": "tense",
+    "colorPalette": [
+      "#0a0f1a",
+      "#1a3a5c",
+      "#e8e0d0",
+      "#2a5f8f",
+      "#c4a882"
+    ],
+    "soundDesignNote": "Low-frequency hum of servers. Distant city drone. Occasional data ping from the holographic display.",
+    "shots": [
+      {
+        "shotNumber": 1,
+        "cameraAngle": "WIDE_SHOT",
+        "subject": "ARJUN at holographic display, back to camera",
+        "action": "ARJUN stands rigid before the display, holographic data washing over him in cold blue light",
+        "motionCue": "very slow push-in from behind, almost imperceptible, over 4 seconds",
+        "durationEstimate": 4,
+        "mood": "mysterious",
+        "lightingNote": "Holographic blue as primary source; practicals off or very low; deep shadows behind him"
+      },
+      {
+        "shotNumber": 2,
+        "cameraAngle": "EXTREME_CLOSE_UP",
+        "subject": "ARJUN's eyes reflected in the holographic display",
+        "action": "Eyes scan data, jaw set; a faint reflection of numbers in his pupils",
+        "expressionCue": "resting intensity — thousand-yard stare processing something irreversible",
+        "motionCue": "static hold — let the data reflections do the motion",
+        "durationEstimate": 3,
+        "mood": "tense",
+        "lightingNote": "Holographic blue rim on cheekbone; everything else near-black"
+      },
+      {
+        "shotNumber": 3,
+        "cameraAngle": "MEDIUM_SHOT",
+        "subject": "ARJUN facing camera",
+        "action": "ARJUN speaks without turning his head; the words come out like a confession to himself",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "They said it couldn't be done. But we're already inside."
+        },
+        "expressionCue": "determined — direct gaze at display, jaw tight, unnaturally still",
+        "motionCue": "static; let performance carry the shot",
+        "durationEstimate": 5,
+        "mood": "tense",
+        "lightingNote": "Hard key from display; fill is almost nothing; deep under-eye shadow"
+      },
+      {
+        "shotNumber": 4,
+        "cameraAngle": "OVER_THE_SHOULDER",
+        "subject": "PRIYA in doorway, ARJUN's back in foreground",
+        "action": "PRIYA leans into the frame, skepticism visible before she speaks",
+        "dialogue": {
+          "character": "PRIYA",
+          "text": "Inside what, exactly? You never finish your sentences."
+        },
+        "expressionCue": "PRIYA: chin slightly lifted, lips pressed — controlled assessment masking real alarm",
+        "motionCue": "PRIYA shifts her weight forward into the room — a controlled lean, not a step",
+        "durationEstimate": 5,
+        "mood": "tense",
+        "lightingNote": "Doorway creates natural light split: PRIYA half-lit from corridor, ARJUN blue from display"
+      },
+      {
+        "shotNumber": 5,
+        "cameraAngle": "CLOSE_UP",
+        "subject": "ARJUN turns to face PRIYA",
+        "action": "ARJUN finally turns; the weight of what he's done settles on his face",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "The Meridian core. Every transaction, every identity record. We own it now."
+        },
+        "expressionCue": "determined edges into vulnerable — looks her in the eye, not triumphant",
+        "motionCue": "slight push-in to tighten on last line",
+        "durationEstimate": 7,
+        "mood": "tense",
+        "lightingNote": "Now lit from both directions: blue front, warm doorway spill; split personality of the shot"
+      }
+    ],
+    "transitionOut": "CUT TO:"
+  },
+  {
+    "sceneNumber": 2,
+    "heading": "INT. SERVER ROOM — CONTINUOUS",
+    "environment": "A cathedral of blinking servers — long corridors of cold blue-white machinery humming at sub-bass frequency; cables thick as vines overhead.",
+    "timeOfDay": "NIGHT",
+    "overallMood": "mysterious",
+    "colorPalette": [
+      "#05090f",
+      "#1a4060",
+      "#0077b6",
+      "#e0f0ff",
+      "#334a5c"
+    ],
+    "soundDesignNote": "Loud server hum, cooling fans, the occasional click of hard drives. Their voices feel swallowed by the noise.",
+    "shots": [
+      {
+        "shotNumber": 1,
+        "cameraAngle": "WIDE_SHOT",
+        "subject": "Server room corridor, ARJUN walking",
+        "action": "ARJUN moves between server racks, trailing fingers lightly along cable bundles; PRIYA follows close",
+        "motionCue": "tracking shot following them from behind, slightly low, walking rhythm",
+        "durationEstimate": 4,
+        "mood": "mysterious",
+        "lightingNote": "LED indicator lights create constellation of blue-green blink; no warm light at all"
+      },
+      {
+        "shotNumber": 2,
+        "cameraAngle": "CLOSE_UP",
+        "subject": "PRIYA's face, three-quarter profile",
+        "action": "PRIYA walks fast, eyes scanning the machinery nervously",
+        "dialogue": {
+          "character": "PRIYA",
+          "text": "Arjun. This wasn't the plan. We were supposed to expose them, not—"
+        },
+        "expressionCue": "stressed — lips pressed, eyes moving, voice clipped by ambient noise",
+        "motionCue": "handheld, slight drift — anxiety in the camera",
+        "durationEstimate": 5,
+        "mood": "tense",
+        "lightingNote": "Server LEDs strobe lightly across her face as she passes each rack"
+      },
+      {
+        "shotNumber": 3,
+        "cameraAngle": "MEDIUM_SHOT",
+        "subject": "ARJUN stops at terminal",
+        "action": "ARJUN halts abruptly, fingers finding the keyboard without looking",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "Not what? Not win?"
+        },
+        "expressionCue": "determined — not turning, almost contemptuous of the question",
+        "motionCue": "static; ARJUN's stillness is the contrast to her motion",
+        "durationEstimate": 3,
+        "mood": "tense",
+        "lightingNote": "Terminal screen adds a third light source: warm amber against the cold room"
+      },
+      {
+        "shotNumber": 4,
+        "cameraAngle": "EXTREME_CLOSE_UP",
+        "subject": "ARJUN's hands on keyboard",
+        "action": "Fingers type precisely; a progress bar appears",
+        "motionCue": "slow push down onto the hands, ending on the enter key",
+        "durationEstimate": 3,
+        "mood": "urgent",
+        "lightingNote": "Only terminal screen light; very tight, claustrophobic"
+      },
+      {
+        "shotNumber": 5,
+        "cameraAngle": "OVER_THE_SHOULDER",
+        "subject": "ARJUN at terminal, screen visible over his shoulder",
+        "action": "Screen confirms ACCESS GRANTED; ARJUN exhales — barely",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "Winning looks different up close."
+        },
+        "expressionCue": "determined tipping into hollow — this doesn't feel like victory",
+        "motionCue": "static, then slow drift right to see more of the screen",
+        "durationEstimate": 5,
+        "mood": "melancholy",
+        "lightingNote": "Terminal warm glow on right side of face; cold blue on left — the split remains"
+      }
+    ],
+    "transitionOut": "CUT TO:"
+  },
+  {
+    "sceneNumber": 3,
+    "heading": "EXT. ROOFTOP — NIGHT",
+    "environment": "A wide urban rooftop, waist-high parapet, city grid sprawling to every horizon in amber and white; wind strong enough to move clothing.",
+    "timeOfDay": "NIGHT",
+    "overallMood": "urgent",
+    "colorPalette": [
+      "#0a0a0a",
+      "#ff6b35",
+      "#f4c95d",
+      "#2e4057",
+      "#e8e8e8"
+    ],
+    "soundDesignNote": "Wind dominant. City noise far below — a constant roar at low volume. Occasional siren.",
+    "shots": [
+      {
+        "shotNumber": 1,
+        "cameraAngle": "WIDE_SHOT",
+        "subject": "PRIYA stepping onto rooftop",
+        "action": "PRIYA emerges from rooftop door; coat snaps in wind; city stretches behind her",
+        "motionCue": "slow crane up from low angle as she walks to parapet",
+        "durationEstimate": 4,
+        "mood": "urgent",
+        "lightingNote": "City amber glow from below as practicals; cold blue moonlight from above; no artificial sources"
+      },
+      {
+        "shotNumber": 2,
+        "cameraAngle": "TWO_SHOT",
+        "subject": "PRIYA at parapet, ARJUN emerging behind",
+        "action": "PRIYA speaks to city, not to ARJUN; he stops a few feet short of her",
+        "dialogue": {
+          "character": "PRIYA",
+          "text": "If Meridian traces this back to us before morning, there's no story. There's just a body count."
+        },
+        "expressionCue": "PRIYA: looking at city, vulnerability under the steel — this is fear, unfiltered",
+        "motionCue": "static; wind does the work",
+        "durationEstimate": 7,
+        "mood": "fearful",
+        "lightingNote": "Both figures backlit against city glow; faces in shadow then catching amber intermittently"
+      },
+      {
+        "shotNumber": 3,
+        "cameraAngle": "CLOSE_UP",
+        "subject": "ARJUN's face",
+        "action": "ARJUN looks at the back of her head — a decision already behind his eyes",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "Then we publish before morning."
+        },
+        "expressionCue": "determined without triumph — this is resignation with intent",
+        "motionCue": "static hold; let the wind move his hair",
+        "durationEstimate": 4,
+        "mood": "urgent",
+        "lightingNote": "City light catches left cheekbone; deep shadow right side"
+      },
+      {
+        "shotNumber": 4,
+        "cameraAngle": "CLOSE_UP",
+        "subject": "PRIYA turns to face him",
+        "action": "PRIYA turns slowly; reads him in the way she reads code — systematically",
+        "dialogue": {
+          "character": "PRIYA",
+          "text": "You've already written it, haven't you."
+        },
+        "expressionCue": "surprised folding immediately into almost-admiration-almost-fury",
+        "motionCue": "slight push-in as the realisation lands",
+        "durationEstimate": 4,
+        "mood": "tense",
+        "lightingNote": "Now both illuminated by city; their faces fully visible for the first time this scene"
+      },
+      {
+        "shotNumber": 5,
+        "cameraAngle": "WIDE_SHOT",
+        "subject": "Both figures against the city",
+        "action": "A beat. Neither moves. The city continues below, indifferent.",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "Three hours ago."
+        },
+        "expressionCue": "ARJUN: almost imperceptible softening — the only moment of real honesty",
+        "motionCue": "very slow pull back, widening to show scale of city vs. two people",
+        "durationEstimate": 6,
+        "mood": "melancholy",
+        "lightingNote": "Maximize city glow on this wide; they are small against it"
+      }
+    ],
+    "transitionOut": "CUT TO:"
+  },
+  {
+    "sceneNumber": 4,
+    "heading": "INT. MERIDIAN CONTROL ROOM — SAME TIME",
+    "environment": "An immense monitoring room — curved walls of screens, data cascading in green and white; everything sterile and permanent-feeling.",
+    "timeOfDay": "NIGHT",
+    "overallMood": "fearful",
+    "colorPalette": [
+      "#050f0a",
+      "#00b050",
+      "#c8ffc8",
+      "#1a1a1a",
+      "#ffffff"
+    ],
+    "soundDesignNote": "Alert tones, keyboard clatter, the white noise of surveillance made ambient.",
+    "shots": [
+      {
+        "shotNumber": 1,
+        "cameraAngle": "LOW_ANGLE",
+        "subject": "NAIR from below",
+        "action": "NAIR stands motionless before the wall of monitors; alerts cascade above him",
+        "motionCue": "static; NAIR does not move. Camera doesn't need to.",
+        "durationEstimate": 4,
+        "mood": "fearful",
+        "lightingNote": "Green screen wash from monitors; makes him look clinical, slightly inhuman"
+      },
+      {
+        "shotNumber": 2,
+        "cameraAngle": "OVER_THE_SHOULDER",
+        "subject": "NAIR facing monitors, alerts visible",
+        "action": "NAIR reads the breach data; a long beat before he speaks",
+        "dialogue": {
+          "character": "NAIR",
+          "text": "Two people. That's all it took."
+        },
+        "expressionCue": "mask-like calm — the more dangerous he is, the quieter he gets",
+        "motionCue": "static; screen data creates environmental motion",
+        "durationEstimate": 5,
+        "mood": "tense",
+        "lightingNote": "He is entirely defined by monitor light; no other source — total institutional world"
+      },
+      {
+        "shotNumber": 3,
+        "cameraAngle": "EXTREME_CLOSE_UP",
+        "subject": "NAIR's hand picking up phone",
+        "action": "His hand lifts the phone; burn scar on the back briefly visible",
+        "expressionCue": "the scar is the expressionCue",
+        "motionCue": "slow push down onto hand as it reaches for phone",
+        "durationEstimate": 3,
+        "mood": "fearful",
+        "lightingNote": "Monitor green on the hand; deep shadow in the burn scar topography"
+      },
+      {
+        "shotNumber": 4,
+        "cameraAngle": "CLOSE_UP",
+        "subject": "NAIR with phone, profile",
+        "action": "NAIR brings the phone to his ear; eyes remain on the screens",
+        "dialogue": {
+          "character": "NAIR",
+          "text": "Find them before they file."
+        },
+        "expressionCue": "eyes do not blink; voice quieter than before — this is how orders become sentences",
+        "motionCue": "static hold",
+        "durationEstimate": 4,
+        "mood": "fearful",
+        "lightingNote": "Hard green edge light from monitors; the shadow side of his face is absolute black"
+      }
+    ],
+    "transitionOut": "CUT TO:"
+  },
+  {
+    "sceneNumber": 5,
+    "heading": "INT. ARJUN'S APARTMENT — PRE-DAWN",
+    "environment": "A sparse one-room apartment — single pool of lamp light on a desk buried in research; everything else in pre-dawn grey-black; city beginning to lighten through blinds.",
+    "timeOfDay": "PRE-DAWN",
+    "overallMood": "intimate",
+    "colorPalette": [
+      "#0f0a07",
+      "#c4843a",
+      "#e8ddd0",
+      "#1a150f",
+      "#3a5a7a"
+    ],
+    "soundDesignNote": "Near silence. City outside barely audible. Clock ticking. The hum of a laptop.",
+    "shots": [
+      {
+        "shotNumber": 1,
+        "cameraAngle": "WIDE_SHOT",
+        "subject": "Apartment — ARJUN at desk, PRIYA across the room",
+        "action": "PRIYA watches from the far wall; a room's width of decision between them",
+        "motionCue": "very slow push in from wide; don't rush the arrival",
+        "durationEstimate": 4,
+        "mood": "intimate",
+        "lightingNote": "Single desk lamp as only source; ARJUN in warm gold, PRIYA in blue-grey near-dark"
+      },
+      {
+        "shotNumber": 2,
+        "cameraAngle": "CLOSE_UP",
+        "subject": "PRIYA's face",
+        "action": "PRIYA watches him with an honesty she doesn't usually permit herself",
+        "dialogue": {
+          "character": "PRIYA",
+          "text": "Once you push that, we can't take it back."
+        },
+        "expressionCue": "vulnerable — the wall is down. She's not asking him to stop. She's asking him to be sure.",
+        "motionCue": "static hold; let her eyes do everything",
+        "durationEstimate": 5,
+        "mood": "intimate",
+        "lightingNote": "Far from the lamp; blue-grey underexposure; shadows collect under eyes"
+      },
+      {
+        "shotNumber": 3,
+        "cameraAngle": "MEDIUM_SHOT",
+        "subject": "ARJUN at desk, finger above keyboard",
+        "action": "ARJUN holds perfectly still — a pause that contains everything",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "We were never going to take it back."
+        },
+        "expressionCue": "determined — but the warmth of the lamp makes him look almost human here",
+        "motionCue": "static hold",
+        "durationEstimate": 5,
+        "mood": "intimate",
+        "lightingNote": "Warm lamp key; softest lighting in the whole film — the truth costs less to look at here"
+      },
+      {
+        "shotNumber": 4,
+        "cameraAngle": "TWO_SHOT",
+        "subject": "PRIYA and ARJUN — her POV across the room",
+        "action": "A long beat. The city is still outside. Then:",
+        "dialogue": {
+          "character": "PRIYA",
+          "text": "Then do it."
+        },
+        "expressionCue": "PRIYA: determined, but soft with it — this is consent and love and grief in three words",
+        "motionCue": "static; hold the beat",
+        "durationEstimate": 6,
+        "mood": "intimate",
+        "lightingNote": "ARJUN gold-lit, PRIYA shadow-lit — the visual divide that's closing"
+      },
+      {
+        "shotNumber": 5,
+        "cameraAngle": "EXTREME_CLOSE_UP",
+        "subject": "ARJUN's finger pressing send",
+        "action": "The key depresses. Screen reads PUBLISHED.",
+        "motionCue": "slow push into the key contact moment; hold on screen confirmation",
+        "durationEstimate": 4,
+        "mood": "triumphant",
+        "lightingNote": "Screen light brightens momentarily on PUBLISHED — the first warm white in the film"
+      },
+      {
+        "shotNumber": 6,
+        "cameraAngle": "CLOSE_UP",
+        "subject": "ARJUN's face post-send",
+        "action": "ARJUN's face after. Nothing changes. Everything has.",
+        "dialogue": {
+          "character": "ARJUN",
+          "text": "It's done."
+        },
+        "expressionCue": "resting — the stillness that comes after, not before",
+        "motionCue": "very slow pull back to include PRIYA entering frame behind him",
+        "durationEstimate": 6,
+        "mood": "melancholy",
+        "lightingNote": "Back to ambient lamp; city outside beginning to lighten; a sliver of dawn through blinds"
+      }
+    ],
+    "transitionOut": "FADE TO BLACK"
+  }
+]

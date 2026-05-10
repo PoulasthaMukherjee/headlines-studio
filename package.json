@@ -1,0 +1,20 @@
+{
+    "name": "headlines-studio-pipeline",
+    "version": "1.0.0",
+    "description": "AI Video Creation Workflow Automation Tool",
+    "scripts": {
+        "mock": "ts-node src/mock-run.ts outputs/sample_run",
+        "run:sample": "ts-node src/index.ts samples/sample_script.txt outputs/live_run"
+    },
+    "dependencies": {
+        "@anthropic-ai/sdk": "^0.39.0"
+    },
+    "devDependencies": {
+        "@types/node": "^20.0.0",
+        "ts-node": "^10.9.2",
+        "typescript": "^5.4.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
